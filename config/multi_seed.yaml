@@ -1,0 +1,4 @@
+bootstrap:
+  scheme: multi_seed
+  n: 20
+  seeds: [0, 7, 14]

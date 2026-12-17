@@ -1,0 +1,3 @@
+bootstrap:
+  scheme: ring
+  n: 20

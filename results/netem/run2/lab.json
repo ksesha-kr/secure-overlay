@@ -1,0 +1,189 @@
+{
+  "mode": "netem",
+  "started": "2026-12-17T17:03:18.859586+00:00",
+  "clock": "perf_counter",
+  "revision": "c94ec8608b98f97eb77eafee648bfd4c1684bfd78c84308a510efbe4d3ef0a4f",
+  "seed": 0,
+  "n": 12,
+  "bootstrap": "star",
+  "netem_delay_ms": 2,
+  "config": {
+    "node_id_bits": 256,
+    "listen_host": "127.0.0.4",
+    "listen_port": 19603,
+    "max_frame_payload": 65536,
+    "k_bucket_size": 4,
+    "alpha": 3,
+    "replication_factor": 3,
+    "bootstrap_peers": [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    "require_secure_channel": true,
+    "lookup_timeout_s": 3,
+    "build_timeout_s": 10,
+    "message_timeout_s": 15,
+    "ttl_default": 240,
+    "republish_interval": 120,
+    "refresh_interval": 60,
+    "purge_interval": 30,
+    "min_relays": 3,
+    "pool_size": 3,
+    "max_file_bytes": 16777216,
+    "file_timeout_s": 30,
+    "tunnel_ttl_s": 300
+  },
+  "sample_timeout_s": 5,
+  "inbox_timeout_s": 2,
+  "bootstrap_peers": [
+    [],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ],
+    [
+      {
+        "host": "127.0.0.1",
+        "port": 19600
+      }
+    ]
+  ],
+  "routes": [
+    [
+      "127.0.0.4",
+      "127.0.0.9",
+      "127.0.0.6",
+      "127.0.0.5",
+      "127.0.0.12"
+    ],
+    [
+      "127.0.0.4",
+      "127.0.0.7",
+      "127.0.0.10",
+      "127.0.0.8",
+      "127.0.0.12"
+    ],
+    [
+      "127.0.0.4",
+      "127.0.0.2",
+      "127.0.0.1",
+      "127.0.0.3",
+      "127.0.0.12"
+    ]
+  ],
+  "samples": [
+    {
+      "phase": "first",
+      "ms": 13.55579200000534,
+      "id": "87c76b48f66ff110a54d04321003085d"
+    },
+    {
+      "phase": "baseline",
+      "ms": 3.4952500000144937,
+      "id": "9530af4eea6e62cb7c2fa2cc1fb773a9"
+    },
+    {
+      "phase": "baseline",
+      "ms": 3.300208000013072,
+      "id": "23aec3bf4c58bb8e26b266c3fce4c9b1"
+    },
+    {
+      "phase": "baseline",
+      "ms": 3.1185420000099384,
+      "id": "a05ba5c4ffafc57930c64939a1cd18ab"
+    },
+    {
+      "phase": "baseline",
+      "ms": 3.0576670000073136,
+      "id": "d69942e078fa01c8b01605b1b958cead"
+    },
+    {
+      "phase": "baseline",
+      "ms": 3.361791999992647,
+      "id": "c5b1455c5bf1b2208fa7984f2d521cef"
+    },
+    {
+      "phase": "delay_2ms",
+      "ms": 57.28545899998494,
+      "id": "9d31bce3b7fdfc23502afd5a27f9ed0b"
+    },
+    {
+      "phase": "delay_2ms",
+      "ms": 56.564457999996876,
+      "id": "30cf057137d0ddcc4d7eb5277feb1d0b"
+    },
+    {
+      "phase": "delay_2ms",
+      "ms": 56.229375000015125,
+      "id": "68f0a4f3fbdeb60df21da293798e0776"
+    },
+    {
+      "phase": "delay_2ms",
+      "ms": 56.598124999993615,
+      "id": "4b47334a09afbc6e818fe028fe2dd761"
+    },
+    {
+      "phase": "delay_2ms",
+      "ms": 57.70483399999193,
+      "id": "cf70ee9ecd75ac8ab404918e44889889"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+bootstrap:
+  scheme: star
+  n: 20
+  seed_index: 0

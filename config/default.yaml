@@ -1,0 +1,13 @@
+node_id_bits: 256
+state_dir: /var/lib/overlay
+listen_host: 0.0.0.0
+listen_port: 7000
+max_frame_payload: 65536
+
+k_bucket_size: 4
+alpha: 3
+replication_factor: 3
+
+bootstrap_peers:
+  - host: node2
+    port: 7000Z

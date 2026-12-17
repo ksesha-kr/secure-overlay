@@ -1,0 +1,17 @@
+services:
+  experiment:
+    build:
+      context: .
+      target: app
+    network_mode: none
+    volumes:
+      - ./runs:/app/runs
+  lab:
+    profiles: [lab]
+    build:
+      context: .
+      target: lab
+    network_mode: none
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - ./runs:/app/runs

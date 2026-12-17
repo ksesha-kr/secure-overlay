@@ -1,0 +1,25 @@
+node_id_bits: 256
+k_bucket_size: 4
+alpha: 3
+replication_factor: 3
+require_secure_channel: true
+
+listen_host: 127.0.0.1
+listen_port_base: 19000
+max_frame_payload: 65536
+
+ttl_default: 240
+republish_interval: 120
+refresh_interval: 60
+purge_interval: 30
+
+state_dir_base: /tmp/overlay_state
+results_dir_base: /tmp/overlay_results
+lookup_timeout_s: 3
+build_timeout_s: 10
+message_timeout_s: 15
+min_relays: 3
+pool_size: 3
+max_file_bytes: 16777216
+file_timeout_s: 30
+tunnel_ttl_s: 300
